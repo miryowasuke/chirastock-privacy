@@ -1,62 +1,39 @@
 ---
-title: Account Deletion
+title: Delete your Chirastock account
 permalink: /delete-account-en.html
 ---
 
-# Account Deletion
+# Delete your account
 
-Thank you for using **Chirastock**.
+[日本語](./delete-account.html) · Chirastock · Version 1.5.7
 
-This page explains how to delete your Chirastock account and data.
+**Everyone will lose access to the groups you own.** Save anything you want to keep first. Deletion cannot be undone.
 
-## How to Delete Your Account
+**Deleting your account does not cancel Premium.** To stop renewals, cancel your subscription separately in the App Store or Google Play, wherever you subscribed.
 
-### 1. In-App Deletion
+## Delete your account in the app
 
-If you have the app installed, you can delete your account as follows:
+1. Open Chirastock and go to **Settings → Delete account**.
+2. On **Review what will be deleted**, check which groups will be deleted, which groups you will leave, and the item and photo counts. Tap **Next**.
+3. On **Final confirmation**, tap **Delete**. Wait for the process to finish.
 
-1. Open the Chirastock app
-2. Go to Settings and select "Delete Account"
-3. Follow the on-screen instructions to complete the deletion
+## What gets deleted and what your family keeps
 
-When you delete your account from within the app, your account and data will be deleted immediately.
+- **Your account.** We delete your sign-in information, profile and requests to join groups.
+- **Groups you own.** We delete these groups and their shared items, notes and stock history, including items added by other members.
+- **Groups someone else owns.** You leave the group. Items, notes and stock history remain. We clear your user ID from the updater fields on items and stock history entries. Names and contact details written in notes remain. Edit them first if needed.
+- **Photos you uploaded.** We delete these even if they appear on items in groups you joined. Items that remain show a default icon in place of the photo.
 
-### 2. Request Deletion by Email
+The photo count on the review screen covers only photos you uploaded. When a group you own is deleted, we also remove photos other members added to its items if no other item still uses them. When a photo is removed from Cloud Storage, a recovery copy is retained for seven days. It is unavailable in the app during that time.
 
-If you have uninstalled the app or cannot access it, you can request account deletion by email:
+## If deletion is interrupted
 
-- **To**: chirastock.miwa@gmail.com
-- **Subject**: Account Deletion Request
-- **Include in your message**:
-  - The email address you registered with
-  - A statement that you wish to delete your account
+You cannot undo steps that have already completed in the app. When your connection is stable, reopen the app and sign in again if needed. Use the interruption notice to review what remains. Confirm again only if you want to continue. If the list changes, review it again. Update the app if an older version cannot resume the process.
 
-## What Will Be Deleted
+We keep a record to prevent duplicate requests and check what remains when you resume. We try to remove it when deletion finishes. Any remaining record can be removed only after at least seven days from the start of the attempt and only if checks confirm that the account is gone and cleanup is safe. There is no fixed seven-day deletion deadline.
 
-When you delete your account, the following information will be removed:
+## If you cannot sign in or prefer to request deletion by email
 
-- Account information (email address and user ID)
-- Groups you created
-- Items you added
-- Notes you added
-- Images you uploaded
+Email [chirastock.miwa@gmail.com](mailto:chirastock.miwa@gmail.com) from your registered address with the subject “Delete my Chirastock account”. We process requests within 30 days of verifying your identity. Do not send passwords, verification codes or group invitation codes.
 
-**Please note**: Data in groups shared with family members may remain accessible to other members. Please consult with group members regarding shared group data.
-
-## Processing Time
-
-- **In-app deletion**: Your account and data will be deleted immediately
-- **Email requests**: We will process your request promptly after confirming your identity (within 30 days at most)
-
-## Contact
-
-If you have questions about account deletion, please contact us:
-
-- Email: chirastock.miwa@gmail.com
-- GitHub: [https://github.com/miryowasuke/chirastock-privacy/issues](https://github.com/miryowasuke/chirastock-privacy/issues)
-
----
-
-[Return to top page](./)
-
-**Chirastock** — simple household inventory you can share with family.
+The 30-day period applies to handling your email request. Authentication backups and purchase records have separate retention periods. See the [Privacy Policy](./privacy-en.html) for details.
